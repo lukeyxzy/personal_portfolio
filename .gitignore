@@ -1,0 +1,18 @@
+# Composer
+/vendor/
+
+# Nette temp logy
+/temp/
+ /log/
+
+# IDE a systémové soubory
+/.idea/
+/.vscode/
+/*.log
+
+# Konfigurační soubory s citlivými údaji
+/config/local.neon
+
+
+# node_modules
+/node_modules/

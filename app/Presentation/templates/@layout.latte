@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,height=device-height, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+	
+<link rel="icon" type="image/svg+xml" href="{$basePath}/uploads/favicon/favicon.svg" />
+<link rel="shortcut icon" href="{$basePath}/uploads/favicon/favicon.ico"/>
+<link rel="apple-touch-icon" sizes="57x57" href="{$basePath}/uploads/favicon/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="{$basePath}/uploads/favicon/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="{$basePath}/uploads/favicon/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="{$basePath}/uploads/favicon/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="{$basePath}/uploads/favicon/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="{$basePath}/uploads/favicon/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="{$basePath}/uploads/favicon/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="{$basePath}/uploads/favicon/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="{$basePath}/uploads/favicon/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{$basePath}/uploads/favicon/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="{$basePath}/uploads/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="{$basePath}/uploads/favicon/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="{$basePath}/uploads/favicon/favicon-16x16.png">
+<link rel="manifest" href="{$basePath}/uploads/favicon/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="{$basePath}/uploads//favicon/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+
+{ifset $canonical}
+    <link rel="canonical" href="{$canonical|escapeHtml}">
+{/ifset}
+
+<title>{$title|escapeHtml}</title>
+    <meta name="description" content="{$description|escapeHtml}" />
+    <meta name="keywords" content="{$keywords|escapeHtml}" />
+    
+	
+	<meta property="og:title" content="{$title|escapeHtml}" />
+<meta property="og:description" content="{$description|escapeHtml}" />
+<meta property="og:type" content="website" />
+	<meta property="og:url" content="{$url|escapeHtml}">
+<meta property="og:image" content="{$ogImage|escapeHtml}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+    <meta name="robots" content="index, follow" />
+	{asset? 'assets/main.js'}
+	<link rel="stylesheet" href="{$basePath}/css/main.css">
+	<link rel="preload" href="css/fonts/Quicksand-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+	<link rel="preload" href="css/fonts/Quicksand-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+	<link rel="preload" href="css/fonts/Quicksand-Light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+	<link rel="preload" href="css/fonts/Quicksand-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+	<link rel="preload" href="css/fonts/Quicksand-SemiBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+	<script src="https://unpkg.com/lottie-web@5.12.0/build/player/lottie.min.js"></script>
+</head>
+
+<body class="bg-light">
+	{if $user->isLoggedIn()}
+	<div class="position-fixed bg-warning z-3 p-5">
+	<a n:href="Sign:out">ODLHÁSIT SE</a></div>
+			{/if}
+
+<div id="main_overlay" class=" w-100 h-100 custom_bg-blur position-fixed z-2 hide"></div>
+<header class="mt-4 position-fixed container start-50 z-3 translate-middle-x p-lg-0">
+<div class="blurBackground px-3" style="border-radius: 0.75rem 0.75rem 25px 25px">
+	<div class="row justify-content-between">
+		<div class="col-6 col-sm-5 col-md-4 col-lg-5 col-xxl d-flex gap-5 py-4">
+			<a n:href="Home:default" class="ps-lg-1 my-auto d-flex gap-1 gap-lg-2">
+			<img src="{$basePath}/uploads/favicon/favicon.svg" alt="Favicon UNOLAB" class="favIcoMaxWidth" style="margin-bottom: -3px;">
+			<img src="{$basePath}/uploads/logo.svg" class="w-100" alt="Logo společnosti UNOLAB" style="max-width:130px;"></a>
+			<div class="d-none d-lg-flex align-items-center ps-2">
+			<div id="animation" style="width: 55px; height: 55px;"></div>
+			<span class="text-success capacityFree">Máme kapacitu na Váš projekt</span>
+			</div>
+		</div>
+		<div class="dropdown col-sm-6 col-5 col-md-4 d-lg-none ps-0 my-auto">
+			<button  class="btn d-flex justify-content-end p-0 collapse" id="custom_dropdownMenuButton" data-bs-toggle="collapse" data-bs-target="#custom_dropdownMenu" aria-expanded="false" aria-controls="custom_dropdownMenu">
+				<img class="img-fluid w-25"  src="{$basePath}/uploads/menu.svg" alt="mobile-menu"> 
+				<span class="fs-2 ms-2 fw-bold">Menu</span>
+			</button>
+		</div>
+		<div id="custom_dropdownMenu" class="col-12 collapse bg-primary py-4 py-lg-0 mt-2 mt-lg-0 col-lg-auto pe-lg-5 pe-xxl-3 customMobileMenuBackground d-lg-flex">
+			<div class="row gap-4 my-auto">
+				<ul id="mainMenu" class="align-items-lg-center col-12 list-unstyled py-3 py-lg-0 d-flex flex-column flex-lg-row gap-4 customFontSizeMenu gap-md-5 gap-lg-4 gap-xl-5 float-md-end m-0">
+				<li class="ps-5 ps-lg-0"><a n:href="OurWork:default" n:class="$presenter->isLinkCurrent('OurWork:*') ? 'active'">Naše práce</a></li>
+				<li class="ps-5 ps-lg-0 "><a n:href="Services:default" n:class="$presenter->isLinkCurrent('Services:*') ? 'active'">Služby</a></li>
+				<li class="ps-5 ps-lg-0 "><a n:href="AboutUs:default" n:class="$presenter->isLinkCurrent('AboutUs:*') ? 'active'">O nás</a></li>
+				<li class="ps-5 ps-lg-0 "><a n:href="Contact:default" n:class="$presenter->isLinkCurrent('Contact:*') ? 'active'">Kontakt</a></li>
+				<li class="ps-5 ps-lg-0"><a n:href="Blog:default" n:class="$presenter->isLinkCurrent('Blog:*') ? 'active', 'position-relative'">Blog
+				<div class="position-absolute rounded-circle text-center articleCount" style="font-size: 0.8rem;width: 20px; height: 20px; right: -18px; top: -5px;">{$articleCount}</div></a></li>
+
+				<li class="d-lg-none d-xxl-block">
+				<a href="{plink Home:default}#offer" id="ctaButton" class="mx-auto rounded-pill ps-3 pe-1 py-1 text-center d-flex align-items-center gap-3" style="width: max-content;"><span class="fw-bold">Cenová nabídka</span>
+				<i id="ctaIcon" class="fa-solid fa-arrow-right rounded-circle d-flex justify-content-center align-items-center" style="width: 40px; height: 40px;"></i>
+
+				</a>
+				</li>
+
+				</ul>
+
+
+
+  <div class="col-12 d-lg-none">
+
+<div class="row gy-3 justify-content-center fs-5 text-white">
+
+
+          <div class="col-auto col-lg-auto">
+         <div class="d-flex align-items-center gap-3 py-1 itemOnPrimaryBg pe-4">
+         
+          				<div class="bg-white p-2 rounded-circle w-auto">
+        	<span style="color: #7100d4"><svg xmlns="https://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 18 18" fill="none"><g clip-path="url(#clip0_29_175)"><path d="M3.75 3H6.75L8.25 6.75L6.375 7.875C7.17822 9.50365 8.49635 10.8218 10.125 11.625L11.25 9.75L15 11.25V14.25C15 14.6478 14.842 15.0294 14.5607 15.3107C14.2794 15.592 13.8978 15.75 13.5 15.75C10.5744 15.5722 7.81512 14.3299 5.74262 12.2574C3.67013 10.1849 2.42779 7.42555 2.25 4.5C2.25 4.10218 2.40804 3.72064 2.68934 3.43934C2.97064 3.15804 3.35218 3 3.75 3Z" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><path d="M11.25 5.25C11.6478 5.25 12.0294 5.40804 12.3107 5.68934C12.592 5.97064 12.75 6.35218 12.75 6.75" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><path d="M11.25 2.25C12.4435 2.25 13.5881 2.72411 14.432 3.56802C15.2759 4.41193 15.75 5.55653 15.75 6.75" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></g><defs><clipPath id="clip0_29_175"><rect width="18" height="18" fill="white"></rect></clipPath></defs></svg>
+					</span>
+        </div>
+        <span style="width:150px;" class="">+420 720 110 826</span>
+         </div>
+        </div>
+				<div class="col-auto col-lg-auto">
+        <div class="d-flex align-items-center gap-3 py-1 itemOnPrimaryBg pe-4">
+        <div class="bg-white p-2 rounded-circle w-auto">
+					<span style="color: #7100d4">
+						<svg xmlns="https://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 18 18" fill="black">
+  						<g clip-path="url(#clip0_29_181)">
+						<path d="M6 9C6 9.79565 6.31607 10.5587 6.87868 11.1213C7.44129 11.6839 8.20435 12 9 12C9.79565 12 10.5587 11.6839 11.1213 11.1213C11.6839 10.5587 12 9.79565 12 9C12 8.20435 11.6839 7.44129 11.1213 6.87868C10.5587 6.31607 9.79565 6 9 6C8.20435 6 7.44129 6.31607 6.87868 6.87868C6.31607 7.44129 6 8.20435 6 9Z" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+						<path d="M12 9.00001V10.125C12 10.6223 12.1975 11.0992 12.5492 11.4508C12.9008 11.8025 13.3777 12 13.875 12C14.3723 12 14.8492 11.8025 15.2008 11.4508C15.5525 11.0992 15.75 10.6223 15.75 10.125V9.00001C15.7519 7.54958 15.2865 6.13714 14.4228 4.9719C13.5591 3.80667 12.3431 2.95062 10.9548 2.53058C9.56652 2.11054 8.07987 2.14885 6.71508 2.63983C5.35028 3.13081 4.17993 4.04834 3.3774 5.25651C2.57488 6.46469 2.18285 7.89923 2.25941 9.34763C2.33597 10.796 2.87704 12.1812 3.80246 13.2981C4.72789 14.4149 5.98844 15.204 7.39739 15.5483C8.80634 15.8927 10.2887 15.7741 11.625 15.21" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+						</g>
+						<defs>
+						<clipPath id="clip0_29_181">
+						<rect width="18" height="18" fill="white"></rect>
+						</clipPath>
+						</defs>
+						</svg>
+					</span>
+                 </div>
+					<span style="width:150px;">info@unolab.cz</span>
+          </div>
+
+</div>
+
+  </div>
+
+
+</div>
+
+			</div>
+		</div>
+	</div>
+
+</div>
+</header>
+
+	<div n:foreach="$flashes as $flash" n:class="flash, $flash->type">{$flash->message}</div>
+	
+	
+{include content}
+
+
+<footer class="position-relative pt-5 mt-5">
+<div class="innerFooter bg-primary py-lg-5 py-3">
+<div class="container text-white pt-5 mt-lg-5 fw-medium fs-5" id="footerContainer">
+	<div class="row justify-content-center gy-4 gy-lg-0 customGap">
+		<div class="col-11 col-md-4 col-lg-3 col-xxl-2 px-5 d-flex flex-column itemOnPrimaryBg py-4" id="operatorInfo">
+				<span class="fs-4 fw-semibold  ps-2 ps-lg-0">Provozovatel:</span>
+		<ul class="list-unstyled pt-lg-4 pt-3 d-flex flex-column gap-2 fs-5">
+		<li class="list-item"><a class="text-white text-decoration-none">Lukáš Dostálek</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none">IČO: 11887940</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none">Ústí nad Orlicí</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none fw-semibold" href="tel:+420720110826">+420 720 110 826</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none fw-semibold" href="mailto:info@unolab.cz">info@unolab.cz</a></li>
+		</ul>
+		</div>
+		<div class="col-11 col-md-4 col-lg-2 col-xxl-2 ps-5 d-flex flex-column px-lg-0 ps-xxl-5 ms-xxl-5 py-md-4 ps-lg-4">
+		<span class="fs-4 fw-semibold ps-2 ps-lg-0">Menu</span>
+		<ul class="list-unstyled pt-lg-4 pt-3 d-flex flex-column gap-2 fs-5">
+		<li class="list-item"><a class="text-white text-decoration-none" n:href="OurWork:default">Naše práce</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none" n:href="Services:default">Služby</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none" n:href="AboutUs:default">O nás</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none" n:href="Contact:default">Kontakt</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none" n:href="Blog:default">Blog</a></li>
+		</ul>
+		<div class="line  bg-white rounded-pill d-block mt-auto  d-lg-none" style="height: 2px; max-width: 150px;"></div>
+		</div>
+
+		<div class="col-11 col-md-4 col-lg-2  col-xxl-2 ps-5 d-flex flex-column px-lg-0  py-md-4">
+		<span class="fs-4 fw-semibold  ps-2 ps-lg-0">Služby</span>
+		<ul class="list-unstyled pt-lg-4 pt-3 d-flex flex-column gap-2 fs-5">
+		<li class="list-item"><a class="text-white text-decoration-none" n:href="services:default">Tvorba webu</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none" n:href="services:default">Grafické práce</a></li>
+		</ul>
+				<div class="line  bg-white rounded-pill d-block mt-auto d-lg-none" style="height: 2px; max-width: 150px;"></div>
+		</div>
+
+				<div class="col-11 col-md-4 col-lg-2 col-xxl-2 ps-5 d-flex flex-column px-lg-0  py-lg-4">
+				<span class="fs-4 fw-semibold  ps-2 ps-lg-0">Sociální sítě</span>
+		<ul class="list-unstyled pt-lg-4 pt-3 d-flex flex-column gap-2 fs-5">
+		<li class="list-item"><a class="text-white text-decoration-none" href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+		<li class="list-item"><a class="text-white text-decoration-none" href="#"><i class="fa-brands fa-square-facebook"></i> Facebook</a></li>
+		</ul>
+				<div class="line  bg-white rounded-pill d-lg-none mt-auto" style="height: 2px; max-width: 150px;"></div>
+		</div>
+			<div class="col-12 col-md-8 col-lg-6 col-xxl-4 d-flex flex-column py-3 mt-lg-3 mt-xxl-0  py-xxl-4" id="footerConsultation">
+				<span class="fs-4 fw-semibold   text-center text-md-start ps-lg-0">Bezplatná konzultace:</span>
+		
+			<div class="pt-lg-4 pt-3">
+				<div class="d-flex bg-white fw-semibold py-3 px-3 justify-content-between px-lg-4" style="border-radius: 25px;">
+		<span class="text-black fw-bold ps-1">Jste připravení <br> začít?</span> 
+		<a class="btn my-auto btn-lg bg-primary text-white fw-semibold rounded-pill" href="#offer">Cenová nabídka</a>	
+		</div>
+			</div>
+
+		</div>
+	</div>
+	<div class="row pt-5 justify-content-center pb-3 mt-lg-3">
+<div class="col-5 px-lg-0 col-lg-2 col-md-3 pb-lg-0 pb-3 pb-md-0 d-flex align-items-center"><img src="{$baseUrl}/uploads/logo_white.svg" alt="logo" class="img-fluid" style="max-width: 175px;">
+</div>
+<div class="col-12 col-md-8 col-lg d-flex justify-content-end">
+<ul class="text-white text-end list-unstyled d-flex flex-column my-auto flex-lg-row gap-lg-5">
+<li>
+<a n:href="PrivacyPolicy:default" class="text-white">Zásady zpracování osobních údajů</a>
+</li>
+
+</ul></div>
+</div>
+</div>
+</div>
+</footer>
+<script type="module" src="{$baseUrl}/build/assets/main-D8hP44G_.js"></script>
+<script src="{$baseUrl}/js/main.js"></script>
+<script>
+  lottie.loadAnimation({
+    container: document.getElementById('animation'),
+    renderer: 'svg',
+    loop: true,
+    autoplay: true,
+    path: {$basePath . '/js/animation.json'}
+  });
+</script>
+<script src="https://kit.fontawesome.com/43815c6956.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

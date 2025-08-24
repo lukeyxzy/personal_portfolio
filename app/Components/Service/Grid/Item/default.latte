@@ -1,0 +1,62 @@
+<div id="service_{$service->id}" class=" customBgEven py-5 my-3 overflow-hidden">
+<div class="container pt-5">
+
+      <div class="row serviceSubHeading ">
+        <div class="col-12 col-lg-5 pt-xl-5">
+
+          <div class="d-flex text-white mx-auto ms-sm-3 me-sm-0 fs-4 rounded mt-5 mt-sm-0 position-relative" style="max-width: fit-content;">
+            <img src="{$basePath}/uploads/{$service->img_file_name}" alt="image" width="100px;" class="serviceTitleImage position-absolute z-1">
+            <span class="px-5 fs-4 ms-sm-5 py-3 fw-semibold position-relative bg-primary rounded z-0">{$service->title}</span>
+          </div>
+
+          <div class="row">
+            <div class="col-lg-11 col-xl-10 col-12">
+              <p class="mt-5 fs-5 fw-medium">{$service->description}</p>
+              <p class="fs-5 fw-bold">{$service->description_bold}</p>  
+            </div>
+          </div>
+        <div class="row my-4 mt-lg-2 mb-lg-0">
+            <div class="col-lg-6 col-10 mx-auto col-md-auto mx-sm-0 col-sm-8 col-lg-auto">
+              <a class="btn btn-lg w-100 mx-auto px-lg-4  my-lg-0 btn-outline-primary trasparentBg fw-semibold">Mám zájem</a>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-6 col-12 p-0 position-relative pb-md-5 pb-lg-0">
+  <img src="{$basePath}/uploads/{$service->img_wrapper}" alt="" class="serviceImgWrapper py-sm-4" style="opacity: 0;">
+<div class="position-absolute imgAbsoluteWrapper top-0">
+<div class="hover-slide-wrapper">
+
+  <img src="{$basePath}/uploads/{$service->img_wrapper}" alt="" class="serviceImgWrapper" style="position: relative; z-index: 1;">
+
+  <img src="{$basePath}/uploads/{$service->img_preview_web}" alt="" class="hover-slide-img">
+</div>
+
+</div>
+
+        </div>
+
+
+  </div>
+
+</div>
+<div class="container mt-5 pt-sm-5 pt-lg-0 mt-xxl-0">
+<div class="row gap-5 justify-content-center px-3">
+
+            {foreach $benefits as $benefit}
+<div  class="w-auto animate-item col-12 col-md-5 col-lg-auto pt-lg-5 pb-3 px-xl-5 blurBackground" style="border-radius: 25px; opacity:0">
+  <div class="d-flex align-items-center gap-3 pb-lg-3 pb-2 flex-column flex-lg-row  mt-n1">
+    <div class="d-flex justify-content-center align-items-center bg-primary text-white rounded-circle" style="width: 30px; height: 30px; font-size: 1.5rem;">+</div>
+    <h3 class="fw-bold fs-5 text-center text-lg-start m-0">{$benefit->title}</h3>
+  </div>
+    <p class="fw-medium fs-5 px-2 px-xl-0" style="max-width:400px;">{$benefit->description}</p>
+</div>
+            {/foreach}
+
+
+</div></div>
+</div>
+
+

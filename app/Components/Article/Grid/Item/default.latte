@@ -1,0 +1,29 @@
+<div class="col-lg-auto col-12 col-md-6 d-flex gx-5" style="max-width: 380px;">
+    <a href="{plink Article:default slug => $article->slug}" class="w-100">
+        <div class="position-relative hoverAnimation blurBackground h-100 d-flex flex-column" style="border-radius: 25px;">
+            <span class="position-absolute end-0 px-3 py-1 m-3 rounded text-white fw-medium {$presenter->getCategoryBadgeClass($article->category->id)}">
+                {$article->category->title}
+            </span>
+
+            <div style="height: 350px;">
+                <img src="{$basePath}/uploads/article_images/{$article->img_file_name}" alt="obrazek"
+                     class="img-fluid"
+                     style="width: 100%; height: 100%; object-fit: cover; border-radius: 25px 25px 0 0;">
+            </div>
+
+            <div class="px-4 pb-5 d-flex flex-column flex-grow-1">
+                <h2 class="mt-4 text-black fs-4 fw-bold">{$article->title}</h2>
+
+
+                <div class="d-flex justify-content-between mt-auto pt-2">
+                    <span class="articleCreationTime fw-medium" data-date="{$article->created_at}">
+                        {$article->created_at|date:'d/m/Y'}
+                    </span>
+                    <span class="fw-medium">
+                        <i class="fa-regular fa-eye me-1"></i>{$article->visits} Zhlédnutí
+                    </span>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>

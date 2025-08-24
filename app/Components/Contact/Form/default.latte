@@ -1,0 +1,27 @@
+{block content}
+<div n:snippet="contactForm">
+    {form contactForm, class=>"px-3 px-sm-5 ajax", data-ajax=>"true"}
+        <div class="mb-3">
+            {label name, class=>"form-label fw-bold" /}
+            {input name, class=>"form-control rounded-pill", style=>"padding: 0.75rem"}
+        </div>
+        <div class="mb-3">
+            {label email, class=>"form-label fw-bold" /}
+            {input email, class=>"form-control rounded-pill", style=>"padding: 0.75rem"}
+        </div>
+
+        <div class="mb-3">
+            {label phone, class=>"form-label fw-bold" /}
+            {input phone, class=>"form-control rounded-pill", style=>"padding: 0.75rem"}
+        </div>
+
+        <div class="mb-3">
+            {label message, class=>"form-label fw-bold"}Vaše zpráva{/label}
+            {input message, class=>"form-control rounded-4", rows=>4, style=>"padding: 0.75rem", placeholder=>"Napište nám něco..."}
+        </div>
+        <div class="d-grid mt-3">
+            {input send, class=>"btn btn-primary rounded-pill py-2 fw-bold w-auto", value=>"Odeslat zprávu"};
+        </div>
+    {/form}
+</div>
+{/block}

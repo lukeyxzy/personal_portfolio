@@ -1,0 +1,16 @@
+{block content}
+{control subSiteBanner}
+{control contact}
+<div n:snippet="flashes" class="position-fixed bottom-0 start-50 translate-middle-x mb-4" style="z-index: 1050; width: 100%; max-width: 360px;">
+  {foreach $flashes as $flash}
+    <div class="alert alert-{$flash->type} d-flex align-items-center shadow rounded-3 mb-3 flash" role="alert">
+      <div class="flex-shrink-0 me-3">
+        <i class="fa-solid fa-check-circle fa-2x text-primary"></i>
+      </div>
+      <div class="fw-semibold">
+        {$flash->message}
+      </div>
+    </div>
+  {/foreach}
+</div>
+{/block}

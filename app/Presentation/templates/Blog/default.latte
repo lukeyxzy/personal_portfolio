@@ -1,0 +1,14 @@
+{block content}
+{control subSiteBanner}
+
+	{if $user->isLoggedIn()}
+<div class="position-fixed p-5 bg-success end-0 top-0">
+<a n:href="Article:add">Přidat článek</a></div>
+{/if}
+
+<div class="container">
+<div class="row gy-5 justify-content-center">
+<h2 class="customColoredHeading fw-bold pt-4 h3">Naše nejnovější články:</h2>
+{control articleGrid}
+</div></div>
+{/block}

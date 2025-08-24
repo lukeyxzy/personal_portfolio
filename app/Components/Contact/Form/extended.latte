@@ -1,0 +1,32 @@
+{block content}
+<div n:snippet="contactForm">
+    {form contactForm, class=>"mx-3 mx-md-0 mt-md-4 ajax", data-ajax=>"true"}
+    <div class="row gy-2">
+    
+            <div class="col-md-4">
+            {label name, class=>"form-label fw-normal fs-5" /}
+            {input name, class=>"form-control py-3"}
+        </div>
+        <div class="col-md-4">
+            {label email, class=>"form-label fw-normal fs-5" /}
+            {input email, class=>"form-control py-3"}
+        </div>
+
+        <div class="col-md-4">
+            {label phone, class=>"form-label fw-normal fs-5" /}
+            {input phone, class=>"form-control py-3"}
+        </div>
+
+        <div class="my-3">
+            {label message, class=>"form-label fw-normal fs-5", value=>"Řekněte nám o Vašem projektu"}Řekněte nám o Vašem projektu {/label}
+            {input message, class=>"form-control py-3", rows=>5, placeholder=>"Popište, co potřebujete..."}
+        </div>
+        <div class="text-md-end text-center">
+                <p>Odesláním formuláře souhlasíte se <a href="#" class="text-white">zpracováním osobních údajů.</a></p>
+            {input send, class=>"btn btn-lg px-lg-5 mt-3 bg-white text-primary fw-semibold px-4 px-sm-5", value=>"Získat cenovou nabídku"}
+        </div>
+    
+    </div>
+    {/form}
+</div>
+{/block}

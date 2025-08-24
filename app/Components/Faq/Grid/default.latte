@@ -1,0 +1,23 @@
+{var $left = []}
+{var $right = []}
+
+{foreach $faqs as $i => $faq}
+    {if $i % 2 === 0}
+        {var $left[] = $faq}
+    {else}
+        {var $right[] = $faq}
+    {/if}
+{/foreach}
+
+<div class="row">
+  <div class="col-12 col-md-6">
+    {foreach $left as $faq}
+      {control 'item-' . $faq->id}
+    {/foreach}
+  </div>
+  <div class="col-12 col-md-6">
+    {foreach $right as $faq}
+      {control 'item-' . $faq->id}
+    {/foreach}
+  </div>
+</div>

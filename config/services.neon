@@ -1,0 +1,21 @@
+services:
+    - App\Security\LoginRateLimiter
+    - App\Core\RouterFactory::createRouter
+    - App\Model\Authenticator
+    - App\Model\MailManager(%mailer%)
+
+search:
+    - in: %appDir%
+      classes:
+        - '*Facade'
+        - '*Factory'
+        - '*Repository'
+        - '*Service'
+
+    - in: %appDir%/Model
+      classes:
+        - '*Manager'
+
+    - in: %appDir%/Components
+      classes:
+        - '*Factory'

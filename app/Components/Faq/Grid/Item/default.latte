@@ -1,0 +1,15 @@
+
+<div class="accordion mb-3 " id="accordionServices">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingServices">
+      <button class="py-4 fs-5 fw-bold accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-{$faq->id}" aria-expanded="false" aria-controls="collapseServices">
+       {$faq->title}
+      </button>
+    </h2>
+    <div id="collapse-{$faq->id}" class="accordion-collapse collapse" aria-labelledby="headingServices" data-bs-parent="#accordionServices">
+      <div class="accordion-body">
+      <p class="py-2 fs-5 fw-medium">{$faq->description}</p>
+      </div>
+    </div>
+  </div>
+</div>

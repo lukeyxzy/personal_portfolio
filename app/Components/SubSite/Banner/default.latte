@@ -1,0 +1,63 @@
+{block content}
+
+<div
+	class="subBanner d-lg-flex align-items-center pt-5 position-relative"
+	{if $citySite}style="background-image: url('{$basePath}/uploads/ourWork.webp');"{/if}
+	{if !$citySite}style="background-image: url('{$basePath}/uploads/{$inputData->desktop_background_file_name}');"{/if}
+	{if !$citySite}id="subBanner_{$inputData->id}"{/if}>
+
+				<p class="fw-bold pt-1 position-absolute" style="opacity: .05; font-size: 250px; left: -50px;">unolab.</p>
+
+	<div class="mainBannerContainer container pb-lg-0 p-lg-0 customPaddingSubSite">
+		<div class="px-lg-4">
+			<div class="row">
+				<div class="col col-lg-7 px-3">
+					<div class="text-center text-sm-start fs-5">
+						<p class="">
+							<a class="text-decoration-none text-black" href="{plink Home:default}">
+								<i class="fa-regular fa-house text-muted" style="font-size: .8em;"></i> Domů
+							</a>
+							/ 
+              {if !$citySite}
+    <span class="fw-bold">{$inputData->breadcrumb_title}</span>
+{else}
+    <span class="fw-bold">{$inputData->title}</span>
+{/if}
+
+						</p>
+						<div class="d-flex mx-auto mx-md-0 flex-column align-items-center" style="max-width: fit-content">
+						
+						<h1 class="bg-primary d-inline-block rounded text-white fs-2 py-2 px-4 fw-semibold position-relative z-2">
+							{if $citySite}
+              Tvorba webů {$inputData->title}
+              {else}
+              {$inputData->title}
+              {/if}
+						</h1>
+       {if $citySite && $inputData->img_file_name}
+    <div class="bg-white rounded text-center mt-n1 px-5 pb-3 pt-2 position-relative z-1" style="max-width: fit-content;">
+	<img src="{$basePath}/uploads/city_logos/{$inputData->img_file_name}" width="180px" class="pt-3">
+	</div>
+{/if}
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<img	
+	{if !$citySite} src="{$basePath}/uploads/{$inputData->mobile_image_file_name}" 
+	alt="{$inputData->mobile_image_alt}"{/if}
+	{if $citySite} src="{$basePath}/uploads/mobile_subsite_work.webp" 
+	alt="Tvorba webových stránek v {$inputData->title}"{/if}
+	 class="img-fluid d-sm-none">
+	
+	<img   
+	 {if !$citySite} src="{$basePath}/uploads/{$inputData->bg_file_name_small}" alt="{$inputData->mobile_image_alt}" {/if} 
+	{if $citySite} src="{$basePath}/uploads/mobile_subsite_work_small" alt="Tvorba webových stránek v {$inputData->title}"{/if} 
+	 class="img-fluid pt-3 d-none d-sm-block d-lg-none z-1 position-relative">
+
+</div>
+
+{/block}

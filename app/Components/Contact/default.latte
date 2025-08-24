@@ -1,0 +1,88 @@
+{block content}
+
+<div class="position-relative overflow-hidden pb-3">
+<div class="container my-5 position-relative z-1">
+
+<img src="{$basePath}/uploads/attachment.webp" alt=""  class="contactAttachment position-absolute z-1" >
+
+
+  <div class="pb-5 pt-5 px-lg-5  blurBackground" style="border-radius: 50px;">
+    <h2 class="fw-bold px-3 pt-3 customColoredHeading text-center">Kontaktujte nás:</h2>
+
+
+    <div class="row justify-content-center fw-medium gap-lg-5 gap-4 gap-sm-3 contactTiles pt-sm-5 mt-5 mt-sm-3">
+
+      <div class="col-11 col-sm-auto bg-white py-3 tileContact" style="border-radius: 50px;">
+		<a href="tel:+420720110826">
+		        <div class="row">
+    	  <div class="col-3 col-lg-auto d-flex px-1 px-lg-3">
+ 		 <img src="{$basePath}/uploads/telephone.webp" class="img-fluid m-auto" alt="Telefon společnosti" width="75">
+		</div>
+          <div class="col-9 col-lg-auto ps-0 ">
+                  <div class="d-flex flex-column">
+          <span class="text-dark fs-6">V pracovní dny 8:00 až 16:00</span>
+          <span class="fs-4 fw-bold text-black">+420 720 110 826</span>
+          <span class="fw-bold" id="telephoneStatus"></span>
+        </div>
+          </div>
+        </div>
+		</a>
+      </div>
+
+  <div class="col-11 col-sm-auto bg-white py-3 tileContact" style="border-radius: 50px; ">
+   <a href="mailto:info@unolab.cz">
+        <div class="row">
+    	  <div class="col-3 col-lg-auto d-flex px-1 px-lg-3">
+ 		 <img src="{$basePath}/uploads/mail.webp" class="img-fluid m-auto" alt="E-mailová adresa společnosti" width="75">
+		</div>
+          <div class="col-9 col-lg-auto ps-0 ">
+                  <div class="d-flex flex-column">
+          <span class="text-dark fs-6">Odpovíme do 24 hodin</span>
+          <span class="fs-4 fw-bold text-black">info@unolab.cz</span>
+          <span class="fw-bold text-black">Napište nám zprávu.</span>
+        </div>
+          </div>
+        </div>
+		</a>
+      </div>
+
+
+
+
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="container mt-lg-5 pt-lg-5">
+<div class="row justify-content-center">
+  <div class="col-12 col-lg-5 px-lg-0 z-1 position-relative">
+<h2 class="fw-bold pb-3 pb-lg-0 pt-lg-5 customWidthLg fs-1">Pošlete nám<span class="text-primary"> zprávu!</span></h2>
+<img src="{$basePath}/uploads/leaning_on_contact.png" alt="Maskot webu zvýrazňující kontaktní formulář" class="position-absolute end-0 d-none d-lg-block" style="top: 75px; width:110%;">
+  </div>
+  <div class="col-12 col-lg-5 px-lg-0  contactUsContainer">
+  <div class="blurBackground py-5" style="border-radius: 50px;">
+    <h2 class="mt-4 mb-5 text-center fw-bold">Napište nám</h2>
+
+{control contactForm}
+
+
+
+</div>
+  </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+{/block}

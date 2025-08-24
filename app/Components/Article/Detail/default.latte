@@ -1,0 +1,59 @@
+
+	{if $user->isLoggedIn()}
+<div class="position-fixed p-5 bg-info end-0 top-0">
+<a href="{plink article:edit $article->id}">Editovat článek</a></div>
+{/if}
+
+<div class="container custom_padding">
+<div class="row pb-lg-5">
+<div class="col-12 col-lg-6">
+	<p class="fw-medium">
+							<a class="text-decoration-none text-black" href="{plink Home:default}">
+								<i class="fa-regular fa-house text-muted" style="font-size: .8em;"></i> Domů
+							</a>
+							/ 
+    <a href="{plink blog:default}" class="text-decoration-none text-black">Blog /</a>
+    <span class="fw-bold">{$article->title}</span>
+						</p>
+        <a href="{plink blog:default}" class="my-lg-1 d-inline-block fw-semibold bg-primary text-white px-4 py-2 rounded"><i class="fa-solid fa-arrow-left me-1"></i> Zpět</a>
+<h1 class=" pt-3 fs-1 pe-3 pe-md-0">{$article->title}</h1>
+<div class=" d-flex gap-3 pb-4 py-lg-0 fw-semibold text-primary">
+<span class="">             {$article->created_at|date:'d/m/Y'}</span> <span class="text-black">|</span>
+                    <span class="">
+                        <i class="fa-regular fa-eye me-1"></i>{$article->visits} Zhlédnutí
+                    </span>
+</div>
+</div>
+
+<div class="col-12 col-lg-6 d-flex justify-content-center">
+ <div class="nmTop" style="max-width: 450px;">
+  <img src="{$basePath}/uploads/article_images/{$article->img_file_name}"  alt="" class="img-fluid" style="border-radius: 25px;">
+  </div>
+</div>  
+
+</div>
+
+<div class="row mt-4 mt-lg-0">
+<div id="articleDescription" class="col-lg-10 pb-md-5 fw-medium fs-5 fw-semibold">
+{$article->description|noescape}
+</div>
+</div>
+
+</div>
+{foreach $article->related('article_paragraph') as $paragraph}
+<div class="customBgEven py-lg-5 py-3"> 
+<div class="container py-2">
+<div class="row reverseEven flex-column-reverse flex-lg-row">
+   <div class="col-lg-6 col-12">
+    <h2 class="pb-3 pt-4 pt-lg-0 ">{$paragraph->title}</h2>
+    <p class="fs-5 fw-medium">{$paragraph->description}</p>
+    </div>
+   <div class="col-lg-6 col-12 d-flex align-items-center justify-content-center">
+  <div class="" style="max-width:400px;">
+     <img src="{$basePath}/uploads/article_images/{$paragraph->img_file_name}" alt="{$paragraph->title}" class="img-fluid" style="border-radius: 25px;">
+     </div></div>
+</div>
+</div>
+</div>
+{/foreach} 
+

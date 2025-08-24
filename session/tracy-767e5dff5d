@@ -1,0 +1,779 @@
+a:1:{s:8:"redirect";a:1:{i:0;a:2:{s:7:"content";a:2:{s:3:"bar";s:1458:"
+<ul class="tracy-row" data-tracy-group="redirect">
+	<li><span title="Previous request before redirect">redirect</span></li>
+
+	<li><a href="#" rel="tracy-debug-panel-Tracy-info-r0"><span title="Execution time">
+<svg viewBox="0 0 2048 2048"><path fill="#86bbf0" d="m640 1153.6v639.3h-256v-639.3z"/><path fill="#6ba9e6" d="m1024 254.68v1538.2h-256v-1538.2z"/><path fill="#4f96dc" d="m1408 897.57v894.3h-256v-894.3z"/><path fill="#3987d4" d="m1792 513.08v1279.8h-256v-1279.8z"/>
+</svg><span class="tracy-label">17.1 ms</span>
+</span></a></li>
+	<li><a href="#" rel="tracy-debug-panel-Nette-Bridges-DITracy-ContainerPanel-r0"><span title="Nette DI Container">
+<svg viewBox="0 0 2048 2048"><path fill="#ae7c21" d="m1675 690.55v-125c0-36-4-60-13-71-9-12-26-18-52-18s-43 6-52 17c-8 11-12 36-12 72v910.62c0 37 4 61 12 72 9 11 26 17 52 17s44-6 52-17c9-12 13-36 13-72v-207h243v165c0 86-4 148-12 187-8 38-21 70-39 96-20 28-45 48-77 59-31 11-87 16-170 16-96 0-161-5-196-16-34-11-63-31-86-59-21-26-36-59-45-97-9-39-14-101-14-186v-826.62c0-85 4-147 13-185s25-71 46-97c23-29 54-49 92-60s102-17 189-17c75 0 130 6 164 17s61 30 81 59c19 26 33 59 41 99 8 39 12 101 12 185v84zm-524 1086.6h-254v-1514.6h254zm-1025 0v-1514.6h316c127 0 212 27 257 81 44 53 66 159 66 316v721.62c0 157-22 263-66 317-44 53-130 80-257 80zm388-314v-884.62c0-35-4-58-13-70-9-11-26-17-53-17h-66v1058.6h66c26 0 44-6 53-17 9-12 14-35 14-70z"/>
+</svg><span class="tracy-label"></span>
+</span></a></li>
+
+</ul>
+";s:6:"panels";s:34965:"<div itemscope>	<div class="tracy-panel tracy-panel-persist tracy-panel-redirect" id="tracy-debug-panel-Tracy-info-r0" data-tracy-content='<style class="tracy-debug">
+	#tracy-debug .tracy-InfoPanel td {
+		white-space: nowrap;
+	}
+	#tracy-debug .tracy-InfoPanel td:nth-child(2) {
+		font-weight: bold;
+		width: 60%;
+	}
+	#tracy-debug .tracy-InfoPanel td[colspan=&#039;2&#039;] b {
+		float: right;
+		margin-left: 2em;
+		white-space: normal;
+	}
+</style>
+
+<h1>System info</h1>
+
+<div class="tracy-inner tracy-InfoPanel">
+<div class="tracy-inner-container">
+<table class="tracy-sortable">
+<tr>
+	<td>Execution time</td><td>17.1 ms</td>
+</tr>
+<tr>
+	<td>CPU usage user + system</td><td>28 % + 53 %</td>
+</tr>
+<tr>
+	<td>Peak of allocated memory</td><td>2.53 MB</td>
+</tr>
+<tr>
+	<td>Included files</td><td>70</td>
+</tr>
+<tr>
+	<td>Classes + interfaces + traits</td><td>54 + 10 + 2</td>
+</tr>
+<tr>
+	<td>OPcache</td><td>–</td>
+</tr>
+<tr>
+	<td>JIT</td><td>–</td>
+</tr>
+<tr>
+	<td>Your IP</td><td>109.81.19.34</td>
+</tr>
+<tr>
+	<td>Server IP</td><td>46.28.106.199</td>
+</tr>
+<tr>
+	<td>HTTP method / response code</td><td>GET / 301</td>
+</tr>
+<tr>
+	<td>PHP</td><td>8.3.24 NTS</td>
+</tr>
+<tr>
+	<td>Tracy</td><td>2.10.10</td>
+</tr>
+<tr>
+	<td>Server</td><td>Apache</td>
+</tr>
+</table>
+
+	<h2><a class="tracy-toggle tracy-collapsed" data-tracy-ref="^div .tracy-InfoPanel-packages">Composer Packages (19 + 4 dev)</a></h2>
+
+	<div class="tracy-InfoPanel-packages tracy-collapsed">
+		<table class="tracy-sortable">
+			<tr><td>latte/latte</td><td>v3.0.22</td></tr>
+			<tr><td>nette/application</td><td>v3.2.6</td></tr>
+			<tr><td>nette/assets</td><td>v1.0.4</td></tr>
+			<tr><td>nette/bootstrap</td><td>v3.2.6</td></tr>
+			<tr><td>nette/caching</td><td>v3.3.1</td></tr>
+			<tr><td>nette/component-model</td><td>v3.1.1</td></tr>
+			<tr><td>nette/database</td><td>v3.2.7</td></tr>
+			<tr><td>nette/di</td><td>v3.2.4</td></tr>
+			<tr><td>nette/forms</td><td>v3.2.6</td></tr>
+			<tr><td>nette/http</td><td>v3.3.2</td></tr>
+			<tr><td>nette/mail</td><td>v4.0.3</td></tr>
+			<tr><td>nette/neon</td><td>v3.4.4</td></tr>
+			<tr><td>nette/php-generator</td><td>v4.1.8</td></tr>
+			<tr><td>nette/robot-loader</td><td>v4.0.3</td></tr>
+			<tr><td>nette/routing</td><td>v3.1.1</td></tr>
+			<tr><td>nette/schema</td><td>v1.3.2</td></tr>
+			<tr><td>nette/security</td><td>v3.2.1</td></tr>
+			<tr><td>nette/utils</td><td>v4.0.7</td></tr>
+			<tr><td>tracy/tracy</td><td>v2.10.10</td></tr>
+		</table>
+	
+		<h2>Dev Packages</h2>
+	<table class="tracy-sortable">
+			<tr><td>nette/tester</td><td>v2.5.5</td></tr>
+			<tr><td>phpstan/phpstan</td><td>2.1.17</td></tr>
+			<tr><td>phpstan/phpstan-nette</td><td>2.0.4</td></tr>
+			<tr><td>symfony/thanks</td><td>v1.4.0</td></tr>
+		</table>
+		</div>
+</div>
+</div>
+
+
+	<div class="tracy-icons">
+		<a href="#" data-tracy-action="window" title="open in window">&amp;curren;</a>
+		<a href="#" data-tracy-action="close" title="close window">&amp;times;</a>
+	</div>
+'></div>	<div class="tracy-panel tracy-panel-persist tracy-panel-redirect" id="tracy-debug-panel-Tracy-errors-r0" data-tracy-content=''></div>	<div class="tracy-panel tracy-panel-persist tracy-panel-redirect" id="tracy-debug-panel-Nette-Bridges-DITracy-ContainerPanel-r0" data-tracy-content='<style class="tracy-debug">
+	#tracy-debug .nette-ContainerPanel table {
+		width: 100%;
+		white-space: nowrap;
+	}
+
+	#tracy-debug .nette-ContainerPanel .created {
+		font-weight: bold;
+	}
+
+	#tracy-debug .nette-ContainerPanel .yes {
+		color: green;
+		font-weight: bold;
+	}
+
+	#tracy-debug .nette-ContainerPanel table pre {
+		display: inline;
+		background: transparent;
+		padding: 0;
+		word-break: normal;
+	}
+</style>
+
+<h1>Nette DI Container</h1>
+
+<div class="tracy-inner nette-ContainerPanel">
+<div class="tracy-inner-container">
+	<p>Source: <a href="editor://open/?file=%2Fdata%2Fweb%2Fvirtuals%2F381216%2Fvirtual%2Ftemp%2Fcache%2Fnette.configurator%2FContainer_6147524e3a.php&amp;amp;line=1&amp;amp;search=&amp;amp;replace=" title="/data/web/virtuals/381216/virtual/temp/cache/nette.configurator/Container_6147524e3a.php" class="tracy-editor">.../temp/cache/nette.configurator/<b>Container_6147524e3a.php</b></a></p>
+
+	<table class="tracy-sortable">
+		<thead>
+		<tr>
+			<th>Name</th>
+			<th>Autowired</th>
+			<th>Service</th>
+			<th>Tags</th>
+		</tr>
+		</thead>
+		<tbody>
+								<tr>
+			<td class=""><small>01</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Application\Routers\RouteList</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>02</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\Authenticator</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>03</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\MailManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>04</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Success\Grid\Item\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>05</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Success\Grid\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>06</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\SubSite\Banner\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>07</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Article\Detail\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>08</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Article\Manipulate\FormFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>09</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Article\Manipulate\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>010</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Article\Grid\Item\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>011</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Article\Grid\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>012</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Contact\Form\FormFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>013</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Contact\Form\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>014</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Contact\Extended\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>015</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Contact\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>016</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Sign\In\FormFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>017</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Sign\In\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>018</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\ScrollItem\Grid\Item\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>019</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\ScrollItem\Grid\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>020</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Faq\Grid\Item\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>021</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Faq\Grid\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>022</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Service\Grid\Item\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>023</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Service\Grid\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>024</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\AboutUs\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>025</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\WhyUs\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>026</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Benefits\Grid\Item\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>027</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Components\Benefits\Grid\ControlFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>028</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\ServiceManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>029</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\FaqManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>030</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\benefitsManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>031</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\UserManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>032</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\ScrollItemsManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>033</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\CityManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>034</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\CategoryManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>035</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\SubSiteBannerManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>036</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\SuccessManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class=""><small>037</small></td>
+			<td class="yes">yes</td>
+			<td>
+									<code>App\Model\ArticleManager</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.1</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\BlogPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.2</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\ContactPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.3</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\OurWorkPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.4</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\SitemapPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.5</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\CityPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.6</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\Error\Error4xx\Error4xxPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.7</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\Error\Error5xx\Error5xxPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.8</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\PrivacyPolicyPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.9</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\ArticlePresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.10</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\AboutUsPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.11</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\ServicesPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.12</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\SignPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.13</td>
+			<td class="">no</td>
+			<td>
+									<code>App\Presentation\HomePresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.14</td>
+			<td class="">no</td>
+			<td>
+									<code>NetteModule\ErrorPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.15</td>
+			<td class="">no</td>
+			<td>
+									<code>NetteModule\MicroPresenter</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.application</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Application\Application</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.linkGenerator</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Application\LinkGenerator</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">application.presenterFactory</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Application\IPresenterFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">assets.registry</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Assets\Registry</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">cache.journal</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Caching\Storages\Journal</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">cache.storage</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Caching\Storage</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">container</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\DI\Container</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">database.default.connection</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Database\Connection</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">database.default.conventions</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Database\Conventions\DiscoveredConventions</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">database.default.explorer</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Database\Explorer</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">database.default.structure</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Database\Structure</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="created">http.request</td>
+			<td class="yes">yes</td>
+			<td>
+									<pre class="tracy-dump tracy-light tracy-collapsed" data-tracy-dump=&#039;{"ref":28}&#039;></pre>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="created">http.requestFactory</td>
+			<td class="yes">yes</td>
+			<td>
+									<pre class="tracy-dump tracy-light tracy-collapsed" data-tracy-dump=&#039;{"ref":27}&#039;></pre>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="created">http.response</td>
+			<td class="yes">yes</td>
+			<td>
+									<pre class="tracy-dump tracy-light tracy-collapsed" data-tracy-dump=&#039;{"ref":24}&#039;></pre>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">latte.latteFactory</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Bridges\ApplicationLatte\LatteFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">latte.templateFactory</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Bridges\ApplicationLatte\TemplateFactory</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="created">mail.mailer</td>
+			<td class="yes">yes</td>
+			<td>
+									<pre class="tracy-dump tracy-light tracy-collapsed" data-tracy-dump=&#039;{"ref":32}&#039;></pre>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">security.passwords</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Security\Passwords</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">security.user</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Security\User</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">security.userStorage</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Nette\Security\UserStorage</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="created">session.session</td>
+			<td class="yes">yes</td>
+			<td>
+									<pre class="tracy-dump tracy-light tracy-collapsed" data-tracy-dump=&#039;{"ref":25}&#039;></pre>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="created">tracy.bar</td>
+			<td class="yes">yes</td>
+			<td>
+									<pre class="tracy-dump tracy-light tracy-collapsed" data-tracy-dump=&#039;{"ref":10}&#039;></pre>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="">tracy.blueScreen</td>
+			<td class="yes">yes</td>
+			<td>
+									<code>Tracy\BlueScreen</code>
+							</td>
+			<td></td>
+		</tr>
+								<tr>
+			<td class="created">tracy.logger</td>
+			<td class="yes">yes</td>
+			<td>
+									<pre class="tracy-dump tracy-light tracy-collapsed" data-tracy-dump=&#039;{"ref":26}&#039;></pre>
+							</td>
+			<td></td>
+		</tr>
+				</tbody>
+	</table>
+
+	<h2>Parameters</h2>
+
+	<div class="nette-ContainerPanel-parameters">
+		<i>disabled via &#039;di › export › parameters&#039;</i>	</div>
+</div>
+</div>
+
+
+	<div class="tracy-icons">
+		<a href="#" data-tracy-action="window" title="open in window">&amp;curren;</a>
+		<a href="#" data-tracy-action="close" title="close window">&amp;times;</a>
+	</div>
+'></div><meta itemprop=tracy-snapshot content='{"28":{"object":"Nette\\Http\\Request","items":[["headers",[["accept-language","cs,en;q=0.9"],["accept-encoding","gzip, deflate"],["accept","text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"],["user-agent","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"],["upgrade-insecure-requests","1"],["connection","keep-alive"],["host","381216.w16.wedos.ws"]],"Nette\\Http\\Request"],["rawBodyCallback",{"ref":30},"Nette\\Http\\Request"],["url",{"ref":29},"Nette\\Http\\Request"],["post",[],"Nette\\Http\\Request"],["files",[],"Nette\\Http\\Request"],["cookies",[],"Nette\\Http\\Request"],["method","GET","Nette\\Http\\Request"],["remoteAddress","109.81.19.34","Nette\\Http\\Request"],["remoteHost",null,"Nette\\Http\\Request"]]},"30":{"object":"Closure()","items":[]},"29":{"object":"Nette\\Http\\UrlScript","items":[["scriptPath","/","Nette\\Http\\UrlScript"],["basePath","/","Nette\\Http\\UrlScript"],["scheme","http","Nette\\Http\\UrlImmutable"],["user","","Nette\\Http\\UrlImmutable"],["password","","Nette\\Http\\UrlImmutable"],["host","381216.w16.wedos.ws","Nette\\Http\\UrlImmutable"],["port",null,"Nette\\Http\\UrlImmutable"],["path","/","Nette\\Http\\UrlImmutable"],["query",[],"Nette\\Http\\UrlImmutable"],["fragment","","Nette\\Http\\UrlImmutable"],["authority",null,"Nette\\Http\\UrlImmutable"]]},"27":{"object":"Nette\\Http\\RequestFactory","items":[["urlFilters",[["path",[["#//#","/"]]],["url",[]]],0],["binary",false,"Nette\\Http\\RequestFactory"],["proxies",[],"Nette\\Http\\RequestFactory"]]},"24":{"object":"Nette\\Http\\Response","items":[["cookieDomain","",0,1],["cookiePath","/",0,2],["cookieSecure",false,0,3],["warnOnBuffer",true,0],["code",200,"Nette\\Http\\Response"]]},"32":{"object":"Nette\\Mail\\SmtpMailer","items":[["connection",null,"Nette\\Mail\\SmtpMailer"],["context",{"ref":"r36"},"Nette\\Mail\\SmtpMailer"],["clientHost","381216.w16.wedos.ws","Nette\\Mail\\SmtpMailer"],["signer",null,"Nette\\Mail\\SmtpMailer"],["host","smtp.wedos.net","Nette\\Mail\\SmtpMailer"],["username","info@unolab.cz","Nette\\Mail\\SmtpMailer"],["password","82.Fofrtech.28","Nette\\Mail\\SmtpMailer"],["port",465,"Nette\\Mail\\SmtpMailer"],["encryption","ssl","Nette\\Mail\\SmtpMailer"],["persistent",false,"Nette\\Mail\\SmtpMailer"],["timeout",20,"Nette\\Mail\\SmtpMailer"]]},"r36":{"resource":"stream-context resource","items":[]},"25":{"object":"Nette\\Http\\Session","items":[["onStart",[],0],["onBeforeWrite",[],0],["regenerated",false,"Nette\\Http\\Session"],["started",false,"Nette\\Http\\Session"],["options",[["cookie_samesite","Lax"],["cookie_lifetime",0],["gc_maxlifetime",10800],["cookie_path","/",2],["cookie_domain","",1],["cookie_secure",false,3]],"Nette\\Http\\Session"],["request",{"ref":28},"Nette\\Http\\Session"],["response",{"ref":24},"Nette\\Http\\Session"],["handler",null,"Nette\\Http\\Session"],["readAndClose",false,"Nette\\Http\\Session"],["fileExists",true,"Nette\\Http\\Session"],["autoStart",true,"Nette\\Http\\Session"]]},"10":{"object":"Tracy\\Bar","items":[["panels",[["Tracy:info",{"ref":11}],["Tracy:errors",{"ref":12}],["Nette\\Bridges\\DITracy\\ContainerPanel",{"ref":22}]],"Tracy\\Bar"],["loaderRendered",false,"Tracy\\Bar"]]},"11":{"object":"Tracy\\DefaultBarPanel","items":[["cpuUsage",[["ru_oublock",-8],["ru_inblock",0],["ru_msgsnd",0],["ru_msgrcv",0],["ru_maxrss",0],["ru_ixrss",0],["ru_idrss",0],["ru_minflt",-44],["ru_majflt",0],["ru_nsignals",0],["ru_nvcsw",0],["ru_nivcsw",0],["ru_nswap",0],["ru_utime.tv_usec",-4781],["ru_utime.tv_sec",0],["ru_stime.tv_usec",-8997],["ru_stime.tv_sec",0]],3],["time",0.017082929611206055,3],["data",null,0],["id","info","Tracy\\DefaultBarPanel"]]},"12":{"object":"Tracy\\DefaultBarPanel","items":[["data",null,0],["id","errors","Tracy\\DefaultBarPanel"]]},"22":{"object":"Nette\\Bridges\\DITracy\\ContainerPanel","items":[["container",{"ref":20},"Nette\\Bridges\\DITracy\\ContainerPanel"],["elapsedTime",null,"Nette\\Bridges\\DITracy\\ContainerPanel"]]},"20":{"object":"Container_6147524e3a","items":[["aliases",[["application","application.application"],["cacheStorage","cache.storage"],["database.default","database.default.connection"],["database.default.context","database.default.explorer"],["httpRequest","http.request"],["httpResponse","http.response"],["nette.cacheJournal","cache.journal"],["nette.database.default","database.default"],["nette.database.default.context","database.default.explorer"],["nette.httpRequestFactory","http.requestFactory"],["nette.latteFactory","latte.latteFactory"],["nette.mailer","mail.mailer"],["nette.presenterFactory","application.presenterFactory"],["nette.templateFactory","latte.templateFactory"],["nette.userStorage","security.userStorage"],["session","session.session"],["user","security.user"]],1],["wiring",[["Nette\\DI\\Container",{"array":null,"length":1}],["Nette\\Application\\Application",{"array":null,"length":1}],["Nette\\Application\\IPresenterFactory",{"array":null,"length":1}],["Nette\\Application\\LinkGenerator",{"array":null,"length":1}],["Nette\\Assets\\Registry",{"array":null,"length":1}],["Nette\\Caching\\Storages\\Journal",{"array":null,"length":1}],["Nette\\Caching\\Storage",{"array":null,"length":1}],["Nette\\Database\\Connection",{"array":null,"length":1}],["Nette\\Database\\IStructure",{"array":null,"length":1}],["Nette\\Database\\Structure",{"array":null,"length":1}],["Nette\\Database\\Conventions",{"array":null,"length":1}],["Nette\\Database\\Conventions\\DiscoveredConventions",{"array":null,"length":1}],["Nette\\Database\\Explorer",{"array":null,"length":1}],["Nette\\Http\\RequestFactory",{"array":null,"length":1}],["Nette\\Http\\IRequest",{"array":null,"length":1}],["Nette\\Http\\Request",{"array":null,"length":1}],["Nette\\Http\\IResponse",{"array":null,"length":1}],["Nette\\Http\\Response",{"array":null,"length":1}],["Nette\\Bridges\\ApplicationLatte\\LatteFactory",{"array":null,"length":1}],["Nette\\Application\\UI\\TemplateFactory",{"array":null,"length":1}],["Nette\\Bridges\\ApplicationLatte\\TemplateFactory",{"array":null,"length":1}],["Nette\\Mail\\Mailer",{"array":null,"length":1}],["Nette\\Mail\\SmtpMailer",{"array":null,"length":1}],["Nette\\Security\\Passwords",{"array":null,"length":1}],["Nette\\Security\\UserStorage",{"array":null,"length":1}],["Nette\\Security\\User",{"array":null,"length":1}],["Nette\\Http\\Session",{"array":null,"length":1}],["Tracy\\ILogger",{"array":null,"length":1}],["Tracy\\BlueScreen",{"array":null,"length":1}],["Tracy\\Bar",{"array":null,"length":1}],["Nette\\Routing\\RouteList",{"array":null,"length":1}],["Nette\\Routing\\Router",{"array":null,"length":1}],["ArrayAccess",{"array":null,"length":1}],["Nette\\Application\\Routers\\RouteList",{"array":null,"length":1}],["Nette\\Security\\Authenticator",{"array":null,"length":1}],["Nette\\Security\\IAuthenticator",{"array":null,"length":1}],["App\\Model\\Authenticator",{"array":null,"length":1}],["App\\Model\\MailManager",{"array":null,"length":1}],["App\\Presentation\\BasePresenter",{"array":null,"length":1}],["Nette\\Application\\UI\\Presenter",{"array":null,"length":1}],["Nette\\Application\\UI\\Control",{"array":null,"length":1}],["Nette\\Application\\UI\\Component",{"array":null,"length":1}],["Nette\\ComponentModel\\Container",{"array":null,"length":1}],["Nette\\ComponentModel\\Component",{"array":null,"length":1}],["Nette\\ComponentModel\\IComponent",{"array":null,"length":1}],["Nette\\ComponentModel\\IContainer",{"array":null,"length":1}],["Nette\\Application\\UI\\SignalReceiver",{"array":null,"length":1}],["Nette\\Application\\UI\\StatePersistent",{"array":null,"length":1}],["Nette\\Application\\UI\\Renderable",{"array":null,"length":1}],["Nette\\Application\\IPresenter",{"array":null,"length":1}],["App\\Presentation\\BlogPresenter",{"array":null,"length":1}],["App\\Presentation\\ContactPresenter",{"array":null,"length":1}],["App\\Presentation\\OurWorkPresenter",{"array":null,"length":1}],["App\\Presentation\\SitemapPresenter",{"array":null,"length":1}],["App\\Presentation\\CityPresenter",{"array":null,"length":1}],["App\\Presentation\\Error\\Error4xx\\Error4xxPresenter",{"array":null,"length":1}],["App\\Presentation\\Error\\Error5xx\\Error5xxPresenter",{"array":null,"length":1}],["App\\Presentation\\PrivacyPolicyPresenter",{"array":null,"length":1}],["App\\Presentation\\ArticlePresenter",{"array":null,"length":1}],["App\\Presentation\\AboutUsPresenter",{"array":null,"length":1}],["App\\Presentation\\ServicesPresenter",{"array":null,"length":1}],["App\\Presentation\\SignPresenter",{"array":null,"length":1}],["App\\Presentation\\HomePresenter",{"array":null,"length":1}],["NetteModule\\ErrorPresenter",{"array":null,"length":1}],["NetteModule\\MicroPresenter",{"array":null,"length":1}],["App\\Components\\Success\\Grid\\Item\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Success\\Grid\\ControlFactory",{"array":null,"length":1}],["App\\Components\\SubSite\\Banner\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Article\\Detail\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Article\\Manipulate\\FormFactory",{"array":null,"length":1}],["App\\Components\\Article\\Manipulate\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Article\\Grid\\Item\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Article\\Grid\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Contact\\Form\\FormFactory",{"array":null,"length":1}],["App\\Components\\Contact\\Form\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Contact\\Extended\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Contact\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Sign\\In\\FormFactory",{"array":null,"length":1}],["App\\Components\\Sign\\In\\ControlFactory",{"array":null,"length":1}],["App\\Components\\ScrollItem\\Grid\\Item\\ControlFactory",{"array":null,"length":1}],["App\\Components\\ScrollItem\\Grid\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Faq\\Grid\\Item\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Faq\\Grid\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Service\\Grid\\Item\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Service\\Grid\\ControlFactory",{"array":null,"length":1}],["App\\Components\\AboutUs\\ControlFactory",{"array":null,"length":1}],["App\\Components\\WhyUs\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Benefits\\Grid\\Item\\ControlFactory",{"array":null,"length":1}],["App\\Components\\Benefits\\Grid\\ControlFactory",{"array":null,"length":1}],["App\\Model\\BaseManager",{"array":null,"length":1}],["App\\Model\\ServiceManager",{"array":null,"length":1}],["App\\Model\\FaqManager",{"array":null,"length":1}],["App\\Model\\benefitsManager",{"array":null,"length":1}],["App\\Model\\UserManager",{"array":null,"length":1}],["App\\Model\\ScrollItemsManager",{"array":null,"length":1}],["App\\Model\\CityManager",{"array":null,"length":1}],["App\\Model\\CategoryManager",{"array":null,"length":1}],["App\\Model\\SubSiteBannerManager",{"array":null,"length":1}],["App\\Model\\SuccessManager",{"array":null,"length":1}],["App\\Model\\ArticleManager",{"array":null,"length":1}]],1],["parameters",[],0],["tags",[],1],["instances",[["tracy.bar",{"ref":10}],["http.requestFactory",{"ref":27}],["http.request",{"ref":28}],["http.response",{"ref":24}],["session.session",{"ref":25}],["tracy.logger",{"ref":26}],["mail.mailer",{"ref":32}]],"Nette\\DI\\Container"],["creating",[],"Nette\\DI\\Container"],["methods",[["__construct",0],["createService01",1],["createService02",2],["createService03",3],["createService04",4],["createService05",5],["createService06",6],["createService07",7],["createService08",8],["createService09",9],["createService010",10],["createService011",11],["createService012",12],["createService013",13],["createService014",14],["createService015",15],["createService016",16],["createService017",17],["createService018",18],["createService019",19],["createService020",20],["createService021",21],["createService022",22],["createService023",23],["createService024",24],["createService025",25],["createService026",26],["createService027",27],["createService028",28],["createService029",29],["createService030",30],["createService031",31],["createService032",32],["createService033",33],["createService034",34],["createService035",35],["createService036",36],["createService037",37],["createServiceApplication__1",38],["createServiceApplication__10",39],["createServiceApplication__11",40],["createServiceApplication__12",41],["createServiceApplication__13",42],["createServiceApplication__14",43],["createServiceApplication__15",44],["createServiceApplication__2",45],["createServiceApplication__3",46],["createServiceApplication__4",47],["createServiceApplication__5",48],["createServiceApplication__6",49],["createServiceApplication__7",50],["createServiceApplication__8",51],["createServiceApplication__9",52],["createServiceApplication__application",53],["createServiceApplication__linkGenerator",54],["createServiceApplication__presenterFactory",55],["createServiceAssets__registry",56],["createServiceCache__journal",57],["createServiceCache__storage",58],["createServiceContainer",59],["createServiceDatabase__default__connection",60],["createServiceDatabase__default__conventions",61],["createServiceDatabase__default__explorer",62],["createServiceDatabase__default__structure",63],["createServiceHttp__request",64],["createServiceHttp__requestFactory",65],["createServiceHttp__response",66],["createServiceLatte__latteFactory",67],["createServiceLatte__templateFactory",68],["createServiceMail__mailer",69],["createServiceSecurity__passwords",70],["createServiceSecurity__user",71],["createServiceSecurity__userStorage",72],["createServiceSession__session",73],["createServiceTracy__bar",74],["createServiceTracy__blueScreen",75],["createServiceTracy__logger",76],["initialize",77],["getDynamicParameter",78],["getParameters",79],["getParameter",80],["getStaticParameters",81],["addService",82],["removeService",83],["getService",84],["getByName",85],["getServiceType",86],["hasService",87],["isCreated",88],["createService",89],["getByType",90],["findAutowired",91],["findByType",92],["findByTag",93],["preventDeadLock",94],["createInstance",95],["callInjects",96],["callMethod",97],["autowireArguments",98],["getMethodName",99]],"Nette\\DI\\Container"],["factories",[],"Nette\\DI\\Container"]]},"26":{"object":"Tracy\\Logger","items":[["directory","/data/web/virtuals/381216/virtual/log",0,4],["email",null,0,5],["fromEmail",null,0],["emailSnooze","2 days",0],["mailer",[[0,{"ref":23}],[1,"send"]],0],["blueScreen",{"ref":13},"Tracy\\Logger"]]},"23":{"object":"Tracy\\Bridges\\Nette\\MailSender","items":[["mailer",{"ref":32},"Tracy\\Bridges\\Nette\\MailSender"],["fromEmail",null,"Tracy\\Bridges\\Nette\\MailSender"],["host","381216.w16.wedos.ws","Tracy\\Bridges\\Nette\\MailSender"]]},"13":{"object":"Tracy\\BlueScreen","items":[["info",[[0,"PHP 8.3.24"],[1,"Apache"],[2,"Tracy 2.10.10"]],0],["collapsePaths",[[0,"/data/web/virtuals/381216/virtual/vendor/tracy"],[1,"/data/web/virtuals/381216/virtual/vendor/nette"],[2,"/data/web/virtuals/381216/virtual/vendor/latte"]],0],["maxDepth",5,0],["maxLength",150,0],["maxItems",100,0],["scrubber",null,0],["keysToHide",[[0,"password"],[1,"passwd"],[2,"pass"],[3,"pwd"],[4,"creditcard"],[5,"credit card"],[6,"cc"],[7,"pin"],[8,"authorization"],[9,"Tracy\\BlueScreen::$snapshot"]],0],["showEnvironment",true,0],["panels",[[0,[[0,"Tracy\\Bridges\\Nette\\Bridge"],[1,"renderNeonError"]]],[1,[[0,"Latte\\Bridges\\Tracy\\BlueScreenPanel"],[1,"renderError"]]]],"Tracy\\BlueScreen"],["actions",[[0,[[0,"Tracy\\Bridges\\Nette\\Bridge"],[1,"renderMemberAccessException"]]],[1,[[0,"Latte\\Bridges\\Tracy\\BlueScreenPanel"],[1,"renderUnknownMacro"]]]],"Tracy\\BlueScreen"],["fileGenerators",[[0,[[0,"Tracy\\BlueScreen"],[1,"generateNewPhpFileContents"]]],[1,{"ref":18}]],"Tracy\\BlueScreen"],["snapshot",null,"Tracy\\BlueScreen"],["fibers",{"ref":14},"Tracy\\BlueScreen"]]},"18":{"object":"Closure($file)","items":[]},"14":{"object":"WeakMap (0)","items":[]}}'></div>";}s:4:"time";i:1755017588;}}}
